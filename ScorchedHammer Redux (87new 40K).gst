@@ -572,10 +572,6 @@
           </constraints>
         </categoryLink>
       </categoryLinks>
-      <constraints>
-        <constraint id="e1ad-5c73-bfd0-3fe2-min" field="forces" includeChildSelections="true" scope="roster" shared="true" type="min" value="1"/>
-        <constraint id="e1ad-5c73-bfd0-3fe2-max" field="forces" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
-      </constraints>
       <costs>
         <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="0"/>
         <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
