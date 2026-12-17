@@ -517,6 +517,71 @@
         <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="5"/>
       </costs>
     </forceEntry>
+    <forceEntry name="Path to Glory" id="0212-1438-8a3a-83f2" hidden="false">
+      <categoryLinks>
+        <categoryLink name="Configuration" id="e325-7aae-94de-a58a" hidden="false" targetId="2eb6-e424-69d8-5b7c"/>
+        <categoryLink name="Dedicated Transport" id="5405-7854-1541-94f4" hidden="false" targetId="21a4-2f2e-888a-1b11">
+          <constraints>
+            <constraint id="774f-3552-ef23-a4ab" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="774f-3552-ef23-a4ab" type="increment" value="1">
+              <repeats>
+                <repeat childId="168f-b2da-4fd7-90d7" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="force" shared="true" value="1"/>
+                <repeat childId="df66-426b-8561-5154" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="force" shared="true" value="1"/>
+                <repeat childId="a2f8-3f8a-6b0f-82d7" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="force" shared="true" value="1"/>
+                <repeat childId="4597-ff43-1b4c-478d" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="force" shared="true" value="1"/>
+                <repeat childId="5227-ca6a-0424-8c0c" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="force" shared="true" value="1"/>
+                <repeat childId="f4bc-7f06-10ba-80a3" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="force" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+          </modifiers>
+        </categoryLink>
+        <categoryLink name="Strategems" id="f9ac-cdb0-dd25-e26b" hidden="false" targetId="1865-5724-ebbb-f26e"/>
+        <categoryLink name="Non Force Org Slot" id="ee21-c36d-e3da-2375" hidden="false" targetId="8c90-5c08-d825-5ee7"/>
+        <categoryLink name="HQ" id="70a6-208e-cb9e-7c3f" hidden="false" targetId="df66-426b-8561-5154">
+          <constraints>
+            <constraint id="e6aa-8b7c-ed35-8984" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="52c4-f00e-6014-883d" field="selections" scope="parent" shared="true" type="max" value="5"/>
+          </constraints>
+        </categoryLink>
+        <categoryLink name="Troop" id="13e1-9969-19ca-1466" hidden="false" targetId="168f-b2da-4fd7-90d7">
+          <constraints>
+            <constraint id="23b5-69c3-8cc8-be31" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="18e6-d0f9-2adf-483d" field="selections" scope="parent" shared="true" type="max" value="6"/>
+          </constraints>
+        </categoryLink>
+        <categoryLink name="Elite" id="ba44-1fd8-13c2-fdf9" hidden="false" targetId="f4bc-7f06-10ba-80a3">
+          <constraints>
+            <constraint id="75ab-4bbe-9bd0-b816" field="selections" scope="parent" shared="true" type="max" value="6"/>
+          </constraints>
+        </categoryLink>
+        <categoryLink name="Fast Attack" id="5ebc-486f-2164-3071" hidden="false" targetId="a2f8-3f8a-6b0f-82d7">
+          <constraints>
+            <constraint id="2d80-e30b-9a93-5785" field="selections" scope="parent" shared="true" type="max" value="3"/>
+          </constraints>
+        </categoryLink>
+        <categoryLink name="Heavy Support" id="b9a4-c622-1847-b703" hidden="false" targetId="4597-ff43-1b4c-478d">
+          <constraints>
+            <constraint id="2d51-d485-8b12-8ab3" field="selections" scope="parent" shared="true" type="max" value="3"/>
+          </constraints>
+        </categoryLink>
+        <categoryLink name="Flyer" id="8e90-57c0-8f78-208c" hidden="false" targetId="5227-ca6a-0424-8c0c">
+          <constraints>
+            <constraint id="58ae-f764-1488-c1da" field="selections" scope="parent" shared="true" type="max" value="3"/>
+          </constraints>
+        </categoryLink>
+      </categoryLinks>
+      <constraints>
+        <constraint id="e1ad-5c73-bfd0-3fe2-min" field="forces" includeChildSelections="true" scope="roster" shared="true" type="min" value="1"/>
+        <constraint id="e1ad-5c73-bfd0-3fe2-max" field="forces" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="0"/>
+        <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+        <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="4"/>
+      </costs>
+    </forceEntry>
   </forceEntries>
   <profileTypes>
     <profileType name="Abillities" id="10e3-235b-fd89-87a6" hidden="false" kind="ability">
@@ -917,7 +982,7 @@
         <characteristic name="Range" typeId="4c40-c12d-8d74-1fe7">24&quot;</characteristic>
         <characteristic name="Type" typeId="b392-8288-2208-6ab2">Rapid Fire 1</characteristic>
         <characteristic name="S" typeId="b6e6-61d9-0a48-2696">4</characteristic>
-        <characteristic name="AP" typeId="15b5-fbf0-b823-d985">0</characteristic>
+        <characteristic name="AP" typeId="15b5-fbf0-b823-d985">-1</characteristic>
         <characteristic name="D" typeId="805f-6ece-e727-1ac1">1</characteristic>
         <characteristic name="Abilities" typeId="90e1-1023-d27e-1bb2">-</characteristic>
       </characteristics>
@@ -1151,7 +1216,7 @@
         <characteristic name="Range" typeId="4c40-c12d-8d74-1fe7">24&quot;</characteristic>
         <characteristic name="Type" typeId="b392-8288-2208-6ab2">Rapid Fire 2</characteristic>
         <characteristic name="S" typeId="b6e6-61d9-0a48-2696">4</characteristic>
-        <characteristic name="AP" typeId="15b5-fbf0-b823-d985">0</characteristic>
+        <characteristic name="AP" typeId="15b5-fbf0-b823-d985">-1</characteristic>
         <characteristic name="D" typeId="805f-6ece-e727-1ac1">1</characteristic>
         <characteristic name="Abilities" typeId="90e1-1023-d27e-1bb2">-</characteristic>
       </characteristics>
@@ -1589,7 +1654,7 @@ Matched Play: This model and any units embarked aboard it are exempt from the Ta
         <characteristic name="Range" typeId="4c40-c12d-8d74-1fe7">24&quot;</characteristic>
         <characteristic name="Type" typeId="b392-8288-2208-6ab2">Rapid Fire 2</characteristic>
         <characteristic name="S" typeId="b6e6-61d9-0a48-2696">4</characteristic>
-        <characteristic name="AP" typeId="15b5-fbf0-b823-d985">0</characteristic>
+        <characteristic name="AP" typeId="15b5-fbf0-b823-d985">-1</characteristic>
         <characteristic name="D" typeId="805f-6ece-e727-1ac1">1</characteristic>
         <characteristic name="Abilities" typeId="90e1-1023-d27e-1bb2">-</characteristic>
       </characteristics>
