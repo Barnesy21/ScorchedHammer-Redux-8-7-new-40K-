@@ -1266,6 +1266,12 @@
         <characteristic name="Save" typeId="952f-14da-4484-d1ea">3+</characteristic>
       </characteristics>
     </profile>
+    <profile name="Brutal Ambition" id="615b-b1fe-ddca-e581" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
+      <characteristics>
+        <characteristic name="Description" typeId="a1eb-0258-504f-a2f2">Chaos Infantry Models equipped with 2 Melee weapons gain the Bonus Attack D3 Special rule on the melee weapon they choose not to use in the Fight phase.
+This does not include Lightning Claws when the model is equipped with 2 weapons</characteristic>
+      </characteristics>
+    </profile>
   </sharedProfiles>
   <sharedRules>
     <rule name="Hateful Volleys" id="6d06-3442-2716-f050" hidden="false">
@@ -1313,6 +1319,7 @@ For the purposes of this ability, a Rapid Fire bolt weapon is any bolt weapon wi
         <infoLink name="Maulerfiend Fists" id="5631-2723-0fde-2340" hidden="false" targetId="b63b-6398-fb66-d106" type="profile"/>
         <infoLink name="Hateful Assault" id="b9a3-45d0-b470-d99f" hidden="false" targetId="73c3-c791-cd2f-6ad2" type="rule"/>
         <infoLink name="Maulerfiend" id="b65b-5f2b-b003-22ec" hidden="false" targetId="ef46-09d9-0a5f-2514" type="profile"/>
+        <infoLink name="Dark Pacts" id="3a0f-1f6e-dc1f-6d72" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Infernal Regeneration" id="25d2-1ed0-1775-e5a3" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
@@ -1379,6 +1386,7 @@ For the purposes of this ability, a Rapid Fire bolt weapon is any bolt weapon wi
         <infoLink name="Daemonic" id="15e8-3fc9-c3c4-cd1e" hidden="false" targetId="1f45-5b21-ff49-2884" type="profile"/>
         <infoLink name="Explodes" id="f4a1-0b66-ae46-ae1d" hidden="false" targetId="3541-94a7-a138-358b" type="rule"/>
         <infoLink name="Hateful Assault" id="d257-7fcd-31c5-0c86" hidden="false" targetId="73c3-c791-cd2f-6ad2" type="rule"/>
+        <infoLink name="Dark Pacts" id="399e-4a28-3a86-680d" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Infernal Regeneration" id="1450-2097-f140-ef4a" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
@@ -1479,6 +1487,7 @@ For the purposes of this ability, a Rapid Fire bolt weapon is any bolt weapon wi
         <infoLink name="Daemonic" id="eaaf-56a2-d3f4-bbcb" hidden="false" targetId="1f45-5b21-ff49-2884" type="profile"/>
         <infoLink name="Hateful Assault" id="9276-085b-c3bd-fc16" hidden="false" targetId="73c3-c791-cd2f-6ad2" type="rule"/>
         <infoLink name="Smoke Launchers" id="f41a-467e-fa47-0cc3" hidden="false" targetId="51af-0fb9-3ca5-d307" type="rule"/>
+        <infoLink name="Dark Pacts" id="6a5b-09b8-e6ce-a76b" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Plague Defiler Claws" id="2d17-43f7-dde0-ea30" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapons">
@@ -2348,6 +2357,7 @@ For the purposes of this ability, a Rapid Fire bolt weapon is any bolt weapon wi
       <infoLinks>
         <infoLink name="Hateful Assault" id="7d93-96b5-8939-21a6" hidden="false" targetId="73c3-c791-cd2f-6ad2" type="rule"/>
         <infoLink name="Hateful Volleys" id="be21-2c07-d71d-1b11" hidden="false" targetId="6d06-3442-2716-f050" type="rule"/>
+        <infoLink name="Dark Pacts" id="55a9-62aa-2170-6d38" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <selectionEntries>
         <selectionEntry name="Cultist Champion" id="9c84-7490-488d-b13b" hidden="false" import="true" type="model">
@@ -3539,6 +3549,7 @@ For the purposes of this ability, a Rapid Fire bolt weapon is any bolt weapon wi
       <infoLinks>
         <infoLink name="Hateful Assault" id="2682-a816-e2e5-5ac5" hidden="false" targetId="73c3-c791-cd2f-6ad2" type="rule"/>
         <infoLink name="Hateful Volleys" id="b7dc-ef77-5221-0f1f" hidden="false" targetId="6d06-3442-2716-f050" type="rule"/>
+        <infoLink name="Dark Pacts" id="7302-330a-32da-8e52" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <selectionEntries>
         <selectionEntry name="Chaos Space Marine" id="f730-1ed9-d22b-3d52" hidden="false" import="true" type="model">
@@ -4147,6 +4158,9 @@ For the purposes of this ability, a Rapid Fire bolt weapon is any bolt weapon wi
           </constraints>
         </entryLink>
       </entryLinks>
+      <infoLinks>
+        <infoLink name="Dark Pacts" id="ad7d-40cb-9931-a065" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
+      </infoLinks>
       <selectionEntries>
         <selectionEntry name="Berserker" id="3ddb-9fde-9d42-ad54" hidden="false" import="true" type="model">
           <constraints>
@@ -4400,6 +4414,7 @@ For the purposes of this ability, a Rapid Fire bolt weapon is any bolt weapon wi
         <infoLink name="Daemonic" id="d8f3-712f-a5ff-ef6d" hidden="false" targetId="1f45-5b21-ff49-2884" type="profile"/>
         <infoLink name="Deep Strike" id="f535-9213-76b0-4af4" hidden="false" targetId="70a9-a55c-0c70-9815" type="rule"/>
         <infoLink name="Hateful Assault" id="be7d-0e7a-fd85-841d" hidden="false" targetId="73c3-c791-cd2f-6ad2" type="rule"/>
+        <infoLink name="Dark Pacts" id="2cab-d951-5030-e5bd" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Fearsome (Aura)" id="d6d5-ab6e-52a4-1921" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
@@ -4485,6 +4500,7 @@ For the purposes of this ability, a Rapid Fire bolt weapon is any bolt weapon wi
       <infoLinks>
         <infoLink name="Deep Strike" id="b14e-1c2a-312d-045e" hidden="false" targetId="70a9-a55c-0c70-9815" type="rule"/>
         <infoLink name="Hateful Assault" id="a609-7c7d-9eb7-bd3c" hidden="false" targetId="73c3-c791-cd2f-6ad2" type="rule"/>
+        <infoLink name="Dark Pacts" id="22dc-a1db-11c5-317a" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Fearsome (Aura)" id="b400-6b3a-7054-d9f8" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
@@ -5634,6 +5650,7 @@ All Black Path and Undivided Units in your army Gain the Following Bonus when ta
       <infoLinks>
         <infoLink name="All is Dust" id="d16a-0730-866f-1335" hidden="false" targetId="757f-d2d3-58c2-e671" type="rule"/>
         <infoLink name="Favoured of Tzeentch" id="e173-1583-065a-e006" hidden="false" targetId="05ff-d99d-319f-9909" type="rule"/>
+        <infoLink name="Dark Pacts" id="1873-af90-df1b-f787" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <selectionEntries>
         <selectionEntry name="Rubric Marine" id="c94b-e58d-33aa-39f4" hidden="false" import="true" type="upgrade">
@@ -5859,6 +5876,7 @@ All Black Path and Undivided Units in your army Gain the Following Bonus when ta
       <infoLinks>
         <infoLink name="Favoured of Tzeentch" id="2277-ea66-7062-40dc" hidden="false" targetId="05ff-d99d-319f-9909" type="rule"/>
         <infoLink name="All is Dust" id="c9b6-6bfa-7948-815f" hidden="false" targetId="757f-d2d3-58c2-e671" type="rule"/>
+        <infoLink name="Dark Pacts" id="7281-d891-8a47-ae52" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Terminator Armour" id="876b-eb77-a6fe-aa9d" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
@@ -6277,6 +6295,8 @@ D3 Effect
       <infoLinks>
         <infoLink name="Hateful Assault" id="ae8b-caf7-36af-2a19" hidden="false" targetId="73c3-c791-cd2f-6ad2" type="rule"/>
         <infoLink name="Hateful Volleys" id="8c47-e313-d772-ef6b" hidden="false" targetId="6d06-3442-2716-f050" type="rule"/>
+        <infoLink name="Dark Pacts" id="d619-2e4b-4071-d351" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
+        <infoLink name="Brutal Ambition" id="807b-6ef7-4f88-d789" hidden="false" targetId="615b-b1fe-ddca-e581" type="profile"/>
       </infoLinks>
       <selectionEntries>
         <selectionEntry name="Chaos Terminator" id="b9b9-5697-13a9-cf5e" hidden="false" import="true" type="model">
@@ -6888,6 +6908,7 @@ D3 Effect
       </costs>
       <infoLinks>
         <infoLink name="Smite" id="70ae-2a98-d469-0927" hidden="false" targetId="d933-af1d-85f4-05df" type="profile"/>
+        <infoLink name="Dark Pacts" id="465e-d0a2-cdb8-a710" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <selectionEntries>
         <selectionEntry name="Type" id="0d9d-2ee0-e72e-97e1" hidden="false" import="true" type="upgrade">
@@ -7288,6 +7309,9 @@ D3 Effect
           </constraints>
         </entryLink>
       </entryLinks>
+      <infoLinks>
+        <infoLink name="Dark Pacts" id="5960-ba73-7840-8056" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
+      </infoLinks>
       <profiles>
         <profile name="Terrifying Crescendo" id="946a-434c-8c7a-2cb5" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
           <characteristics>
@@ -7413,6 +7437,7 @@ D3 Effect
       </entryLinks>
       <infoLinks>
         <infoLink name="Scout" id="5cfc-731a-4870-f0b1" hidden="false" targetId="d9f4-7d62-442c-e50f" type="rule"/>
+        <infoLink name="Dark Pacts" id="321c-28c5-acac-0257" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Excessive Assault" id="4b6e-aed4-05df-6a11" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
@@ -7533,6 +7558,9 @@ D3 Effect
           </constraints>
         </entryLink>
       </entryLinks>
+      <infoLinks>
+        <infoLink name="Dark Pacts" id="74f0-eb90-f33d-2371" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
+      </infoLinks>
       <profiles>
         <profile name="Daemonic Chosen" id="3192-40b6-5b8c-f907" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
           <characteristics>
@@ -7609,6 +7637,7 @@ D3 Effect
       <infoLinks>
         <infoLink name="Objective Defieled" id="7803-cd40-fe12-9490" hidden="false" targetId="87ca-935a-f7f6-6ffd" type="rule"/>
         <infoLink name="Infiltrator" id="d6e1-4a54-1e84-a34a" hidden="false" targetId="74b3-2e30-9d76-a958" type="rule"/>
+        <infoLink name="Dark Pacts" id="3f74-2b9f-7416-7aa4" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <selectionEntries>
         <selectionEntry name="Tormentor" id="c852-d926-6222-797b" hidden="false" import="true" type="upgrade">
@@ -7798,6 +7827,7 @@ D3 Effect
         <infoLink name="Daemonic" id="a6d3-c34f-3dd9-f7e5" hidden="false" targetId="1f45-5b21-ff49-2884" type="profile"/>
         <infoLink name="Explodes" id="8478-8fda-9965-1f03" hidden="false" targetId="3541-94a7-a138-358b" type="rule"/>
         <infoLink name="Smoke Launchers" id="27e8-6844-fd8b-8e3d" hidden="false" targetId="51af-0fb9-3ca5-d307" type="rule"/>
+        <infoLink name="Dark Pacts" id="b8c1-eec8-cacc-2000" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <selectionEntries>
         <selectionEntry name="Cupola" id="1b6a-2daf-5409-7edd" hidden="false" import="true" type="upgrade">
@@ -7946,6 +7976,7 @@ D3 Effect
       </costs>
       <infoLinks>
         <infoLink name="Smite" id="7e89-1254-c910-c149" hidden="false" targetId="d933-af1d-85f4-05df" type="profile"/>
+        <infoLink name="Dark Pacts" id="dd49-99a0-d5d2-d3d4" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <selectionEntries>
         <selectionEntry name="Type" id="b8fe-3297-eac5-c63e" hidden="false" import="true" type="upgrade">
@@ -8358,6 +8389,7 @@ D3 Effect
         <infoLink name="Explodes" id="f1fa-6385-e36a-1fd2" hidden="false" targetId="3541-94a7-a138-358b" type="rule"/>
         <infoLink name="Hateful Assault" id="5a68-9d1e-81a0-cc15" hidden="false" targetId="73c3-c791-cd2f-6ad2" type="rule"/>
         <infoLink name="Daemonic" id="eb1c-6899-ddfd-87cf" hidden="false" targetId="1f45-5b21-ff49-2884" type="profile"/>
+        <infoLink name="Dark Pacts" id="4efa-6df3-131c-6ffe" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Hellbrute" id="db69-dd3c-7cd2-2dda" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
@@ -8709,6 +8741,7 @@ D3 Effect
         <infoLink name="Smoke Launchers" id="7ff3-bd8b-91b9-f38c" hidden="false" targetId="51af-0fb9-3ca5-d307" type="rule"/>
         <infoLink name="Explodes" id="881f-86fe-8d82-6cb0" hidden="false" targetId="3541-94a7-a138-358b" type="rule"/>
         <infoLink name="Angels of Death" id="22a9-0d25-a862-448a" hidden="false" targetId="01a4-bec8-b573-fde7" type="rule"/>
+        <infoLink name="Dark Pacts" id="9ea2-11c3-6002-b8d3" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Rhino Transport" id="0bac-9dd5-5d5f-2318" hidden="false" typeId="d0b7-278c-fa1f-edd9" typeName="Transport">
@@ -8764,6 +8797,7 @@ D3 Effect
       </entryLinks>
       <infoLinks>
         <infoLink name="Chaos Land Raider" id="963e-c0bf-cd0b-2341" hidden="false" targetId="ddcd-9815-b888-bf47" type="profile"/>
+        <infoLink name="Dark Pacts" id="5099-b775-de84-2fdd" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Land Raider Transport" id="5ece-26e1-b66a-e8cf" hidden="false" typeId="d0b7-278c-fa1f-edd9" typeName="Transport">
@@ -8929,6 +8963,7 @@ D3 Effect
       <infoLinks>
         <infoLink name="Sigil of Corruption" id="bb17-ab7f-6573-6a2d" hidden="false" targetId="9ca5-041a-ec6a-fe8d" type="profile"/>
         <infoLink name="Infernal Regeneration" id="4f59-bb4d-6bef-b285" hidden="false" targetId="8679-ff30-dbee-0dc3" type="profile"/>
+        <infoLink name="Dark Pacts" id="5f9f-0071-9a66-68ff" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Lord Discordant on Helstalker" id="1920-4491-7beb-60b0" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
@@ -9145,6 +9180,10 @@ D3 Effect
       <entryLinks>
         <entryLink name="Mark of Chaos" id="a43a-cfd2-e371-57f0" hidden="false" import="true" targetId="4308-99eb-2d61-fb7e" type="selectionEntry"/>
       </entryLinks>
+      <infoLinks>
+        <infoLink name="Dark Pacts" id="2ce0-85f7-020d-a095" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
+        <infoLink name="Brutal Ambition" id="9efa-7d66-3055-8d21" hidden="false" targetId="615b-b1fe-ddca-e581" type="profile"/>
+      </infoLinks>
       <profiles>
         <profile name="Chosen Marauders" id="6144-0b9c-d36e-6807" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
           <characteristics>
@@ -10094,6 +10133,9 @@ D3 Effect
       <entryLinks>
         <entryLink name="Mark of Chaos" id="ffd8-3e5c-79a6-79d0" hidden="false" import="true" targetId="4308-99eb-2d61-fb7e" type="selectionEntry"/>
       </entryLinks>
+      <infoLinks>
+        <infoLink name="Dark Pacts" id="06ca-c552-b378-9733" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
+      </infoLinks>
       <profiles>
         <profile name="Barbed Grappel" id="1aa2-c4bd-24ea-ffe7" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
           <characteristics>
@@ -10501,6 +10543,9 @@ D3 Effect
         <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
         <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
       </costs>
+      <infoLinks>
+        <infoLink name="Dark Pacts" id="43c6-c566-fbda-f604" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
+      </infoLinks>
       <profiles>
         <profile name="Warpsmith" id="56bb-66fc-2a62-dffc" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
           <characteristics>
@@ -10711,6 +10756,7 @@ D3 Effect
     <selectionEntry name="Accursed Cultists" id="1ac4-2cac-3e8c-46a0" hidden="false" import="true" type="upgrade">
       <infoLinks>
         <infoLink name="Scout" id="eceb-9d0c-c69c-fdac" hidden="false" targetId="d9f4-7d62-442c-e50f" type="rule"/>
+        <infoLink name="Dark Pacts" id="6ac7-fae5-b922-bf63" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Howling Horde" id="4762-bcd6-f24f-c42e" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
@@ -10745,6 +10791,11 @@ the move may bring its models into Engagement Range of that enemy</characteristi
             <constraint id="3a3b-d324-5599-9d30" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="5"/>
             <constraint id="f913-2c11-c654-793d" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="10"/>
           </constraints>
+          <costs>
+            <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="9"/>
+            <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+            <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+          </costs>
           <profiles>
             <profile name="Mutant" id="cf1c-2b94-ffa7-ca5c" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
               <characteristics>
@@ -10776,6 +10827,11 @@ the move may bring its models into Engagement Range of that enemy</characteristi
             <constraint id="f137-e4d2-7f15-f04f" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="3"/>
             <constraint id="0fe2-7875-6ae7-260d" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="6"/>
           </constraints>
+          <costs>
+            <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="15"/>
+            <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+            <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+          </costs>
           <profiles>
             <profile name="Torment" id="0001-c16a-ee61-5bb9" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
               <characteristics>
@@ -10824,6 +10880,9 @@ the move may bring its models into Engagement Range of that enemy</characteristi
         </entryLink>
         <entryLink name="Mark of Chaos" id="7a65-87e2-82ce-5303" hidden="false" import="true" targetId="4308-99eb-2d61-fb7e" type="selectionEntry"/>
       </entryLinks>
+      <infoLinks>
+        <infoLink name="Dark Pacts" id="846d-bc29-150e-0c5d" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
+      </infoLinks>
       <profiles>
         <profile name="Faithful Flock" id="6d14-4a20-8754-429c" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
           <characteristics>
@@ -11094,6 +11153,9 @@ Duration: turn end</characteristic>
           </constraints>
         </entryLink>
       </entryLinks>
+      <infoLinks>
+        <infoLink name="Dark Pacts" id="28ea-e05b-af61-c4ec" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
+      </infoLinks>
       <selectionEntries>
         <selectionEntry name="Dark Appostle" id="1a12-d30c-724f-9bb7" hidden="false" import="true" type="upgrade">
           <constraints>
@@ -11260,6 +11322,7 @@ whatever the roll (1 included), the chosen Dark Disciple model is then destroyed
       </entryLinks>
       <infoLinks>
         <infoLink name="Daemonic" id="5752-aad5-0493-34f3" hidden="false" targetId="1f45-5b21-ff49-2884" type="profile"/>
+        <infoLink name="Dark Pacts" id="69ab-3e97-1652-ddec" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Venom Crawler" id="64e9-4cf4-291a-8aa2" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
@@ -11386,6 +11449,7 @@ whatever the roll (1 included), the chosen Dark Disciple model is then destroyed
       <infoLinks>
         <infoLink name="Daemonic" id="b7d0-124c-355f-e310" hidden="false" targetId="1f45-5b21-ff49-2884" type="profile"/>
         <infoLink name="Deep Strike" id="2ec1-1a67-ee2a-0d79" hidden="false" targetId="70a9-a55c-0c70-9815" type="rule"/>
+        <infoLink name="Dark Pacts" id="cd74-14eb-c1c4-7679" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Fleshmetal Guns - D3" id="d869-571d-ec3a-345c" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
@@ -11482,6 +11546,7 @@ whatever the roll (1 included), the chosen Dark Disciple model is then destroyed
       <infoLinks>
         <infoLink name="Daemonic" id="aa66-17d2-ce28-01a9" hidden="false" targetId="1f45-5b21-ff49-2884" type="profile"/>
         <infoLink name="Deep Strike" id="c0f5-8b92-f5ea-0a35" hidden="false" targetId="70a9-a55c-0c70-9815" type="rule"/>
+        <infoLink name="Dark Pacts" id="aef2-317b-9c93-edc3" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Fleshmetal Weapons - D3" id="6177-2ebd-4e15-3710" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
@@ -11557,12 +11622,30 @@ on any Charge move by this unit, pick 1× enemy unit; every model of this unit i
     </selectionEntry>
     <selectionEntry name="Warptalons" id="2caf-e903-d80e-f9c5" hidden="false" import="true" type="upgrade"/>
     <selectionEntry name="Raptors" id="d5f3-bdeb-94fa-e3bb" hidden="false" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Infantry" id="af17-800c-fe8d-31dc" hidden="false" primary="false" targetId="2853-e9f2-7a9e-0e91"/>
+        <categoryLink name="Fly" id="d298-db25-1890-39bb" hidden="false" primary="false" targetId="c2c7-dbd8-014b-2228"/>
+        <categoryLink name="Faction: Chaos" id="7b8b-650b-219c-93db" hidden="false" primary="false" targetId="fe3b-618d-1e31-f4db"/>
+        <categoryLink name="Faction: Heretic Astartes" id="56bf-0271-0db5-f2fa" hidden="false" primary="false" targetId="0349-c0bf-197c-9f69"/>
+        <categoryLink name="Faction: &lt;Legion&gt;" id="ca70-b9f8-bf2c-9497" hidden="false" primary="false" targetId="a121-0140-1a64-5a50"/>
+      </categoryLinks>
+      <entryLinks>
+        <entryLink name="Mark of Chaos" id="2670-a911-4fb4-15b9" hidden="false" import="true" targetId="4308-99eb-2d61-fb7e" type="selectionEntry"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Dark Pacts" id="5d6f-2c9c-d07d-6496" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
+      </infoLinks>
       <selectionEntries>
         <selectionEntry name="Raptor Champion" id="5993-dc53-59b0-9989" hidden="false" import="true" type="upgrade">
           <constraints>
             <constraint id="0b0d-9ae9-aeb4-d024-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
             <constraint id="0b0d-9ae9-aeb4-d024-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
+          <costs>
+            <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="19"/>
+            <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+            <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+          </costs>
           <profiles>
             <profile name="Raptor Champion" id="2cf1-9426-5c00-84de" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
               <characteristics>
@@ -11578,31 +11661,345 @@ on any Charge move by this unit, pick 1× enemy unit; every model of this unit i
               </characteristics>
             </profile>
           </profiles>
+          <selectionEntries>
+            <selectionEntry name="Weapon Selection" id="d07c-cd44-8a9c-432e" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="35b3-ecba-9632-9c8b" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                <constraint id="b18e-d434-85b0-e908" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="1"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry name="Plasma Pistol &amp; Chainsword" id="3535-db00-a8db-896a" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="dfd9-52af-18ff-8bdd" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="5"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Plasma Pistol" id="0299-3233-6f08-cc74" hidden="false" targetId="4cad-8e15-0a15-5da1" type="profile"/>
+                    <infoLink name="Astartes Chainsword" id="ae1f-587c-b9e2-af31" hidden="false" targetId="255f-2329-c08e-ff09" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Plasma Pistol &amp; Power Sword" id="8896-b966-628d-9987" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="fbd9-d3b6-9a12-e70e" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="10"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Plasma Pistol" id="d066-e08a-cd51-aa0d" hidden="false" targetId="4cad-8e15-0a15-5da1" type="profile"/>
+                    <infoLink name="Power Sword" id="1d85-1cdf-a902-1b96" hidden="false" targetId="5e7d-82e2-f13c-31ec" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Bolt Pistol and Eviscerator" id="57f2-5495-8eff-8a93" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="b996-b074-c2d3-0a43" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="6"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Bolt Pistol" id="1ad3-b220-1858-500e" hidden="false" targetId="1806-24b6-c877-b09c" type="profile"/>
+                    <infoLink name="Eviscerator" id="589c-1e79-8cb9-f8c4" hidden="false" targetId="ce91-8894-19c0-2086" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Lightning Claws" id="e2e2-7c66-a8cf-9b6b" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="fd71-3101-cb9d-b316" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="10"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Lightning Claw" id="91fb-d0ea-a77c-b390" hidden="false" targetId="ed15-587c-d157-575a" type="profile"/>
+                    <infoLink name="Lightning Claw" id="4254-78d1-985e-4f60" hidden="false" targetId="ed15-587c-d157-575a" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Lightning Claw and Bolt Pistol" id="c5af-dc53-e9b5-632b" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="c9ea-2065-d2c8-5d81" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="5"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Bolt Pistol" id="5b89-1d86-92e9-2cd0" hidden="false" targetId="1806-24b6-c877-b09c" type="profile"/>
+                    <infoLink name="Lightning Claw" id="fa99-e70f-2dd5-e9c9" hidden="false" targetId="ed15-587c-d157-575a" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Power Fist and Bolt Pistol" id="fac2-a529-35ef-80f4" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="6a32-2ac4-443e-7331" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="7"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Bolt Pistol" id="a251-72a3-0a91-a06f" hidden="false" targetId="1806-24b6-c877-b09c" type="profile"/>
+                    <infoLink name="Power Fist" id="5235-76b2-6060-5199" hidden="false" targetId="224f-aeee-d137-5ce0" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Plasma Pistol &amp; Power Axe" id="cda1-fd6d-1da9-cc3d" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="51ab-f836-8538-685f" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="9"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Plasma Pistol" id="0fdc-d58e-7f05-1037" hidden="false" targetId="4cad-8e15-0a15-5da1" type="profile"/>
+                    <infoLink name="Accursed Power Axe" id="d846-4815-5601-ca29" hidden="false" targetId="6340-24ce-b522-23f1" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Plasma Pistol &amp; Power Maul" id="d185-f0c7-021b-eda3" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="a294-e94f-7299-e1fc" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="8"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Plasma Pistol" id="1e9d-1080-4099-aa67" hidden="false" targetId="4cad-8e15-0a15-5da1" type="profile"/>
+                    <infoLink name="Power Maul" id="1cf7-24c2-d2b8-7707" hidden="false" targetId="2787-ecbc-1ea4-857e" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Plasma Pistol &amp; Power Fist" id="df1f-75ab-4e3a-f0a6" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="af51-9960-7972-165e" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="12"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Plasma Pistol" id="d89b-4d61-8a11-1b82" hidden="false" targetId="4cad-8e15-0a15-5da1" type="profile"/>
+                    <infoLink name="Power Fist" id="e98c-6701-905b-2d99" hidden="false" targetId="224f-aeee-d137-5ce0" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Bolt Pistol and Chainsword" id="b4bd-4772-2975-f162" defaultAmount="1" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="8aa3-7dea-37bc-71b4" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Bolt Pistol" id="985e-dd59-e07a-6bdf" hidden="false" targetId="1806-24b6-c877-b09c" type="profile"/>
+                    <infoLink name="Astartes Chainsword" id="bfd0-2da9-da4f-1f2c" hidden="false" targetId="255f-2329-c08e-ff09" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntry>
+          </selectionEntries>
         </selectionEntry>
         <selectionEntry name="Raptor" id="4125-2430-9ad7-f278" hidden="false" import="true" type="upgrade">
           <constraints>
             <constraint id="68a4-582c-7161-5a74" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="4"/>
             <constraint id="f91e-6d09-9628-e41e" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="9"/>
           </constraints>
+          <costs>
+            <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="19"/>
+            <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+            <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+          </costs>
           <infoLinks>
             <infoLink name="Raptor" id="687e-a670-896f-3479" hidden="false" targetId="5dc9-6b49-7733-0367" type="profile"/>
+            <infoLink name="Astartes Chainsword" id="c0e6-b24b-f55f-8445" hidden="false" targetId="255f-2329-c08e-ff09" type="profile"/>
+            <infoLink name="Bolt Pistol" id="bfb4-5ce0-1298-4ff5" hidden="false" targetId="1806-24b6-c877-b09c" type="profile"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry name="Raptor Mutant" id="9caf-01d7-9eea-4679" hidden="false" import="true" type="upgrade">
           <constraints>
             <constraint id="30ba-4f96-eea3-dfe0" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
+          <costs>
+            <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="23"/>
+            <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+            <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+          </costs>
           <infoLinks>
             <infoLink name="Raptor" id="9ba1-dea2-41e1-6cb0" hidden="false" targetId="5dc9-6b49-7733-0367" type="profile"/>
           </infoLinks>
+          <profiles>
+            <profile name="Hideous Mutations" id="5ac0-d547-ddad-4c5c" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapons">
+              <characteristics>
+                <characteristic name="Range" typeId="4c40-c12d-8d74-1fe7">Melee</characteristic>
+                <characteristic name="Type" typeId="b392-8288-2208-6ab2">Melee</characteristic>
+                <characteristic name="S" typeId="b6e6-61d9-0a48-2696">5</characteristic>
+                <characteristic name="AP" typeId="15b5-fbf0-b823-d985">-1</characteristic>
+                <characteristic name="D" typeId="805f-6ece-e727-1ac1">2</characteristic>
+                <characteristic name="Abilities" typeId="90e1-1023-d27e-1bb2">-</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
         </selectionEntry>
         <selectionEntry name="Raptor /WF Special Weapon" id="1c76-5de5-3ba0-6d8c" hidden="false" import="true" type="upgrade">
           <constraints>
             <constraint id="4561-08d8-507d-198f" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
+          <costs>
+            <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="19"/>
+            <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+            <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+          </costs>
           <infoLinks>
             <infoLink name="Raptor" id="0a23-9abe-6671-091e" hidden="false" targetId="5dc9-6b49-7733-0367" type="profile"/>
           </infoLinks>
+          <selectionEntries>
+            <selectionEntry name="Weapon Selection" id="6c68-7917-558b-b04f" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="a9e2-13b2-2a7c-37ce" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                <constraint id="df3e-3ec3-d12e-6cb3" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="1"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry name="Plasma Pistol &amp; Chainsword" id="184c-7ffc-2bb6-84a2" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="2cf8-b643-3cf9-95cc" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="5"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Plasma Pistol" id="84dc-2de4-9c95-242e" hidden="false" targetId="4cad-8e15-0a15-5da1" type="profile"/>
+                    <infoLink name="Astartes Chainsword" id="96e6-2e82-565f-44d2" hidden="false" targetId="255f-2329-c08e-ff09" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Plasma Pistol &amp; Power Sword" id="f2df-9042-ba7b-ec37" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="97bf-6165-7398-10d3" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="10"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Plasma Pistol" id="0e78-946c-a1a6-f3bb" hidden="false" targetId="4cad-8e15-0a15-5da1" type="profile"/>
+                    <infoLink name="Power Sword" id="8c2c-db84-aed0-9a18" hidden="false" targetId="5e7d-82e2-f13c-31ec" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Bolt Pistol and Eviscerator" id="6a3a-bf4b-45f2-0630" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="2aec-4965-adba-e85c" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="6"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Bolt Pistol" id="1d48-704b-24fa-126d" hidden="false" targetId="1806-24b6-c877-b09c" type="profile"/>
+                    <infoLink name="Eviscerator" id="0938-59b5-1829-001e" hidden="false" targetId="ce91-8894-19c0-2086" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Lightning Claws" id="7180-fad3-a27f-902d" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="70dc-848b-d256-615a" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="10"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Lightning Claw" id="38f5-7069-c566-2c86" hidden="false" targetId="ed15-587c-d157-575a" type="profile"/>
+                    <infoLink name="Lightning Claw" id="4df4-1f32-a178-3450" hidden="false" targetId="ed15-587c-d157-575a" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Lightning Claw and Bolt Pistol" id="ced8-eabf-2b12-7691" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="620d-bf5a-86ce-4c26" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="5"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Bolt Pistol" id="2888-a57c-078e-af5d" hidden="false" targetId="1806-24b6-c877-b09c" type="profile"/>
+                    <infoLink name="Lightning Claw" id="5ef2-22a3-aa13-82a7" hidden="false" targetId="ed15-587c-d157-575a" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Power Fist and Bolt Pistol" id="c2ea-12ba-f0fa-65fc" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="4d21-18e3-7e64-63a8" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="7"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Bolt Pistol" id="329c-cc25-f006-4f97" hidden="false" targetId="1806-24b6-c877-b09c" type="profile"/>
+                    <infoLink name="Power Fist" id="b8a8-d5bd-83a6-fd12" hidden="false" targetId="224f-aeee-d137-5ce0" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Plasma Pistol &amp; Power Axe" id="0b5d-3f58-5ca2-81bf" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="dc24-48ad-c921-eb89" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="9"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Plasma Pistol" id="63de-2b25-634e-8e91" hidden="false" targetId="4cad-8e15-0a15-5da1" type="profile"/>
+                    <infoLink name="Accursed Power Axe" id="3a59-318e-20c8-5487" hidden="false" targetId="6340-24ce-b522-23f1" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Plasma Pistol &amp; Power Maul" id="5b25-ea93-b9d8-3ce5" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="af4f-f253-11aa-7b8b" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="8"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Plasma Pistol" id="2d38-8851-b6f6-76b4" hidden="false" targetId="4cad-8e15-0a15-5da1" type="profile"/>
+                    <infoLink name="Power Maul" id="7887-1f0a-53b1-6ca3" hidden="false" targetId="2787-ecbc-1ea4-857e" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Plasma Pistol &amp; Power Fist" id="5745-04f6-b4cd-be09" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="591e-52b5-c0ef-9119" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="12"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Plasma Pistol" id="a67b-c34c-3757-1f32" hidden="false" targetId="4cad-8e15-0a15-5da1" type="profile"/>
+                    <infoLink name="Power Fist" id="5b64-3af9-1c02-c373" hidden="false" targetId="224f-aeee-d137-5ce0" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntry>
+          </selectionEntries>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
@@ -11623,6 +12020,7 @@ on any Charge move by this unit, pick 1× enemy unit; every model of this unit i
       </entryLinks>
       <infoLinks>
         <infoLink name="Daemonic" id="795d-6518-c60a-8091" hidden="false" targetId="1f45-5b21-ff49-2884" type="profile"/>
+        <infoLink name="Dark Pacts" id="30e6-733d-27ba-9a53" hidden="false" targetId="2024-d649-d323-85c0" type="profile"/>
       </infoLinks>
       <profiles>
         <profile name="Unholy Bloodshed" id="b0aa-b8bf-092b-45de" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
@@ -11713,7 +12111,7 @@ on any Charge move by this unit, pick 1× enemy unit; every model of this unit i
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Shroud Claws" id="305c-b864-3044-7cc1" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Terror Claws" id="305c-b864-3044-7cc1" hidden="false" import="true" type="upgrade">
       <comment>Nessissis Claw</comment>
     </selectionEntry>
   </sharedSelectionEntries>

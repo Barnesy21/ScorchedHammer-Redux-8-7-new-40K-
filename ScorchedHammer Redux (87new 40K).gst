@@ -1144,7 +1144,7 @@
         <characteristic name="S" typeId="b6e6-61d9-0a48-2696">User</characteristic>
         <characteristic name="AP" typeId="15b5-fbf0-b823-d985">-2</characteristic>
         <characteristic name="D" typeId="805f-6ece-e727-1ac1">1</characteristic>
-        <characteristic name="Abilities" typeId="90e1-1023-d27e-1bb2">Shred, If two lightning claws are equipped gain Extra Attack special rule</characteristic>
+        <characteristic name="Abilities" typeId="90e1-1023-d27e-1bb2">Shred, If two lightning claws are equipped gain Extra Attacks D3 special rule</characteristic>
       </characteristics>
     </profile>
     <profile name="Melta Bomb" id="601d-447c-863a-0ecb" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapons">
@@ -1635,9 +1635,15 @@ Matched Play: This model and any units embarked aboard it are exempt from the Ta
         <characteristic name="Abilities" typeId="90e1-1023-d27e-1bb2">Devastating wounds</characteristic>
       </characteristics>
     </profile>
-    <profile name="Death to the False Emperor" id="2024-d649-d323-85c0" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
+    <profile name="Dark Pacts" id="2024-d649-d323-85c0" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
       <characteristics>
-        <characteristic name="Description" typeId="a1eb-0258-504f-a2f2">Each time you target an IMPERIUM unit, Melee Attacks have sustained Hits 1 Special rule if the weapon already has sustained hits Add 1 to the sustained hits Value</characteristic>
+        <characteristic name="Description" typeId="a1eb-0258-504f-a2f2">During any Phase this model may make a leadership test and choose one of the abillities listed below, if they fail the test they take the number of unsaved wounds equal to how much they failed the leadership test by. Example a Unit with a leadership of 8. Rolls a 4 the unit takes unsaved wounds
+
+
+Malicious Volley: This model gains the sustained hits 1 special Rule
+
+
+Warp strikes: This unit gains Lethal hits on all weapons.</characteristic>
       </characteristics>
     </profile>
     <profile name="Daemonic" id="1f45-5b21-ff49-2884" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
@@ -2001,7 +2007,7 @@ Matched Play: This model and any units embarked aboard it are exempt from the Ta
         <characteristic name="S" typeId="b6e6-61d9-0a48-2696">+1</characteristic>
         <characteristic name="AP" typeId="15b5-fbf0-b823-d985">-2</characteristic>
         <characteristic name="D" typeId="805f-6ece-e727-1ac1">1</characteristic>
-        <characteristic name="Abilities" typeId="90e1-1023-d27e-1bb2">If a model is equipped with 2 of this weapon Gain the Extra Attacks Special Rule</characteristic>
+        <characteristic name="Abilities" typeId="90e1-1023-d27e-1bb2">This weapon used the Brutal Ambition SR when in close combat</characteristic>
       </characteristics>
     </profile>
     <profile name="Lasher Tendrils" id="e3e7-1430-a1e5-6cab" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapons">
