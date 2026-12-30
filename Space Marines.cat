@@ -2778,16 +2778,6 @@
         <characteristic name="Description" typeId="a1eb-0258-504f-a2f2">This Model has a 4+ Invulnerable Save</characteristic>
       </characteristics>
     </profile>
-    <profile name="Hand Flamer" id="9ba0-5cd2-ba25-df5b" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapons">
-      <characteristics>
-        <characteristic name="Range" typeId="4c40-c12d-8d74-1fe7">12&quot;</characteristic>
-        <characteristic name="Type" typeId="b392-8288-2208-6ab2">Pistol D6</characteristic>
-        <characteristic name="S" typeId="b6e6-61d9-0a48-2696">3</characteristic>
-        <characteristic name="AP" typeId="15b5-fbf0-b823-d985">0</characteristic>
-        <characteristic name="D" typeId="805f-6ece-e727-1ac1">1</characteristic>
-        <characteristic name="Abilities" typeId="90e1-1023-d27e-1bb2">Torrant, Ignores cover</characteristic>
-      </characteristics>
-    </profile>
     <profile name="Stormdropship" id="15fd-054a-9f25-49a9" hidden="false" typeId="163a-a7eb-6df2-c02e" typeName="Vehicle Unit">
       <characteristics>
         <characteristic name="M" typeId="0df1-75ce-6b80-72bf">20-50&quot;</characteristic>
@@ -14597,6 +14587,11 @@ Shields of the Chapter: Each time an invulnerable saving throw is made for a mod
                   <constraints>
                     <constraint id="bdf5-6a9a-617e-500c" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="1"/>
                   </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="2"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
                   <infoLinks>
                     <infoLink name="Boltgun" id="428c-88e2-cb40-2ef9" hidden="false" targetId="6e59-15d1-ba4a-238f" type="profile"/>
                     <infoLink name="Boltgun" id="fa27-045f-5b47-7a29" hidden="false" targetId="6e59-15d1-ba4a-238f" type="profile"/>
@@ -14820,6 +14815,11 @@ Shields of the Chapter: Each time an invulnerable saving throw is made for a mod
                   <constraints>
                     <constraint id="1ce0-55ef-6c30-245d" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="1"/>
                   </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="2"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
                   <infoLinks>
                     <infoLink name="Boltgun" id="6bbb-8d63-5177-7627" hidden="false" targetId="6e59-15d1-ba4a-238f" type="profile"/>
                     <infoLink name="Boltgun" id="5ef6-f9dd-81a9-ddcf" hidden="false" targetId="6e59-15d1-ba4a-238f" type="profile"/>
@@ -14953,7 +14953,6 @@ Shields of the Chapter: Each time an invulnerable saving throw is made for a mod
         </selectionEntry>
         <selectionEntry name="Space Marine Biker /WF Special weapon" id="8b57-2b02-c2cc-3ef0" hidden="false" import="true" type="model">
           <constraints>
-            <constraint id="8204-eabe-699d-4341" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
             <constraint id="a072-c9c9-41b4-25d0" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
           </constraints>
           <costs>

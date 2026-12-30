@@ -217,6 +217,11 @@
         <categoryLink name="HQ" id="97a5-16e6-117f-48f1" hidden="false" primary="true" targetId="df66-426b-8561-5154"/>
       </categoryLinks>
     </entryLink>
+    <entryLink name="Wartrukk" id="affb-7bc6-2e42-fba3" hidden="false" import="true" targetId="9a8d-7e03-e98c-c5d6" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Fast Attack" id="44ac-c50f-d3ee-60b6" hidden="false" primary="true" targetId="a2f8-3f8a-6b0f-82d7"/>
+      </categoryLinks>
+    </entryLink>
   </entryLinks>
   <selectionEntries>
     <selectionEntry name="Ghazghkull Thraka" id="5088-c61d-f0fc-7e4c" hidden="false" import="true" type="upgrade">
@@ -1231,12 +1236,10 @@
         <characteristic name="Abilities" typeId="90e1-1023-d27e-1bb2">Bonus attacks 2</characteristic>
       </characteristics>
     </profile>
-    <profile name="Waaaagh!" id="dd89-99dc-fe29-f2c7" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
+    <profile name="Intimidating Motivation" id="dd89-99dc-fe29-f2c7" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
       <characteristics>
-        <characteristic name="Description" typeId="a1eb-0258-504f-a2f2">Once Per Game You may call a Waaagh! When you do your army has the Riled Up Rule is active for this turn for all Models in the army.
-
-
-This ability can only be used once per Warboss, Speed boss or Beast Boss.</characteristic>
+        <characteristic name="Description" typeId="a1eb-0258-504f-a2f2">Once per battle round, At any point during your movement phase.
+Select one friendly Ork unit within 6&quot; of this model. That unit is riled up for the remainder of the battle round</characteristic>
       </characteristics>
     </profile>
     <profile name="Breakin&apos; Heads" id="cc2c-d34d-1e26-9c28" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
@@ -2159,6 +2162,11 @@ When rolling to wound this unit, use the Big Mek’s Toughness while it is on th
         <characteristic name="Description" typeId="a1eb-0258-504f-a2f2">This model can Fall Back in your Movement phase and still shoot and/or charge during its turn. In addition, it can move and fire Heavy Weapons without suffering the penalty to its hit rolls. This model only gains a bonus to its saving throws for being in cover if at least 1/2 of the model is obscured from the bearer.</characteristic>
       </characteristics>
     </profile>
+    <profile name="Never to Busy to fight" id="877e-ad7b-9ec1-f7f9" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
+      <characteristics>
+        <characteristic name="Description" typeId="a1eb-0258-504f-a2f2">This unit is Eligible to fight in a turn in which they are in close combat.</characteristic>
+      </characteristics>
+    </profile>
   </sharedProfiles>
   <sharedRules>
     <rule name="Dakka Dakka Dakka" id="feb4-9b03-3a5c-0f74" hidden="false">
@@ -2213,6 +2221,24 @@ You may Select a Different Option for each launcher.</description>
         <constraint id="8c28-65dc-21b8-8c02-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
         <constraint id="8c28-65dc-21b8-8c02-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
       </constraints>
+      <rules>
+        <rule name="Riled Up" id="03ed-0354-0af9-2c2f" hidden="false">
+          <description>This rule is only active if anther rule says this is active otherwise, this ability is not used.
+Riled Up Units have the following special rules and abilities:
+
+
+Sustained hits 1 Special Rule applied to all attacks.
+
+
+All Models in the Army have a 5+ Invulnerable save
+
+
+All models may Advance and Charge during this turn.</description>
+        </rule>
+        <rule name="Waaaagh!" id="96f0-3dd4-6aec-1c99" hidden="false">
+          <description>Once per battle, if your Warlord is a Warboss unit type, You may call a Waaagh!. All Units in your army are riled up for the turn.</description>
+        </rule>
+      </rules>
       <selectionEntries>
         <selectionEntry name="No Clan" id="7251-6ad7-9c61-e98e" hidden="false" import="true" type="upgrade">
           <constraints>
@@ -2395,6 +2421,7 @@ weapon by a model in a unit with this Subkultur, while that model or any model i
         <categoryLink name="Faction: &lt;Clan&gt;" id="7efd-ddae-9999-8eba" hidden="false" primary="false" targetId="820e-9090-439a-e7d1"/>
       </categoryLinks>
       <infoLinks>
+        <infoLink name="Never to Busy to fight" id="14c9-8f92-1f18-77e6" hidden="false" targetId="877e-ad7b-9ec1-f7f9" type="profile"/>
         <infoLink name="&apos;Ere We Go!" id="efce-f82d-26bb-3a04" hidden="false" targetId="a095-edc1-6ea8-2e6d" type="rule"/>
         <infoLink name="Dakka Dakka Dakka" id="92ed-6ef2-3bd6-74f7" hidden="false" targetId="feb4-9b03-3a5c-0f74" type="rule"/>
         <infoLink name="Mob Rule" id="ade8-867b-8ca3-507b" hidden="false" targetId="65d2-d249-0c9f-97d2" type="rule"/>
@@ -2792,7 +2819,7 @@ weapon by a model in a unit with this Subkultur, while that model or any model i
       <infoLinks>
         <infoLink name="Warboss" id="3017-ee02-14a7-ec97" hidden="false" targetId="8d9c-b72b-af62-a91d" type="profile"/>
         <infoLink name="Breakin&apos; Heads" id="da49-1445-05be-3e46" hidden="false" targetId="cc2c-d34d-1e26-9c28" type="profile"/>
-        <infoLink name="Waaaagh!" id="d121-5b15-0fdb-5275" hidden="false" targetId="dd89-99dc-fe29-f2c7" type="profile"/>
+        <infoLink name="Intimidating Motivation" id="d121-5b15-0fdb-5275" hidden="false" targetId="dd89-99dc-fe29-f2c7" type="profile"/>
         <infoLink name="Dead Tough" id="07c5-4f2c-8b19-5c1a" hidden="false" targetId="ef6e-237c-ba6b-8cd1" type="profile"/>
         <infoLink name="Dakka Dakka Dakka" id="b6f3-aa0e-7e06-5b40" hidden="false" targetId="feb4-9b03-3a5c-0f74" type="rule"/>
         <infoLink name="&apos;Ere We Go!" id="c91c-a4b2-59e6-901f" hidden="false" targetId="a095-edc1-6ea8-2e6d" type="rule"/>
@@ -8345,7 +8372,72 @@ weapon by a model in a unit with this Subkultur, while that model or any model i
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Beastboss" id="1801-6cc1-65c1-e54e" hidden="false" import="true" type="upgrade"/>
-    <selectionEntry name="Wartrukk" id="9a8d-7e03-e98c-c5d6" hidden="false" import="true" type="upgrade"/>
+    <selectionEntry name="Wartrukk" id="9a8d-7e03-e98c-c5d6" hidden="false" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Faction: Ork" id="34a2-7045-d13f-0542" hidden="false" primary="false" targetId="363c-d816-cf96-15a3"/>
+        <categoryLink name="Calvary" id="a21a-a6b1-ee52-ca9c" hidden="false" primary="false" targetId="b6f9-cd66-5fbf-a0cd"/>
+        <categoryLink name="SpeedFreaks" id="4a1a-7a04-f815-61f3" hidden="false" primary="false" targetId="3286-7468-2ab1-3c60"/>
+        <categoryLink name="Faction: &lt;Clan&gt;" id="d5f4-9bff-aa10-d640" hidden="false" primary="false" targetId="820e-9090-439a-e7d1"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Speedmob support" id="c7ee-78f9-d1f5-9fda" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
+          <characteristics>
+            <characteristic name="Description" typeId="a1eb-0258-504f-a2f2">If a Model in this unit with within 6&quot; of a Friendly Speed Freaks unit, this model gains the lone operative special rule.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntries>
+        <selectionEntry name="Wartrukk" id="509a-1cbf-3bca-a13f" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="86a2-c093-3292-9693" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="3443-0855-710c-47bb" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="3"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="70"/>
+            <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+            <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Kustom Shoota" id="565a-91ec-c8a1-2621" hidden="false" targetId="2ba2-8f42-d099-b109" type="profile"/>
+          </infoLinks>
+          <profiles>
+            <profile name="Wartrukk" id="93fe-37af-8901-c6e7" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+              <characteristics>
+                <characteristic name="M" typeId="f861-1936-95cc-e6d3">12&quot;</characteristic>
+                <characteristic name="WS" typeId="6d32-22be-cfa3-e21b">3+</characteristic>
+                <characteristic name="BS" typeId="a1a2-1b7c-7431-d43d">5+</characteristic>
+                <characteristic name="S" typeId="ffee-9c9b-6655-d843">5</characteristic>
+                <characteristic name="T" typeId="7dd6-7000-6498-6a92">6</characteristic>
+                <characteristic name="W" typeId="f05f-2129-62a8-9a30">7</characteristic>
+                <characteristic name="A" typeId="d794-d261-842e-1ef8">4</characteristic>
+                <characteristic name="Ld" typeId="95fd-4f19-4acc-61f8">7</characteristic>
+                <characteristic name="Save" typeId="952f-14da-4484-d1ea">4+</characteristic>
+              </characteristics>
+            </profile>
+            <profile name="Multi-Blasta Launcha" id="26b1-c73a-36f0-ad33" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapons">
+              <characteristics>
+                <characteristic name="Range" typeId="4c40-c12d-8d74-1fe7">24&quot;</characteristic>
+                <characteristic name="Type" typeId="b392-8288-2208-6ab2">Assault D3+3</characteristic>
+                <characteristic name="S" typeId="b6e6-61d9-0a48-2696">8</characteristic>
+                <characteristic name="AP" typeId="15b5-fbf0-b823-d985">-2</characteristic>
+                <characteristic name="D" typeId="805f-6ece-e727-1ac1">3</characteristic>
+                <characteristic name="Abilities" typeId="90e1-1023-d27e-1bb2">-</characteristic>
+              </characteristics>
+            </profile>
+            <profile name="Custom Choppa" id="3d18-6f38-622e-40eb" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapons">
+              <characteristics>
+                <characteristic name="Range" typeId="4c40-c12d-8d74-1fe7">Melee</characteristic>
+                <characteristic name="Type" typeId="b392-8288-2208-6ab2">Melee</characteristic>
+                <characteristic name="S" typeId="b6e6-61d9-0a48-2696">5</characteristic>
+                <characteristic name="AP" typeId="15b5-fbf0-b823-d985">-2</characteristic>
+                <characteristic name="D" typeId="805f-6ece-e727-1ac1">2</characteristic>
+                <characteristic name="Abilities" typeId="90e1-1023-d27e-1bb2">-</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
     <selectionEntry name="Hunter Rig" id="1c3c-2d1d-b075-6f54" hidden="false" import="true" type="upgrade"/>
     <selectionEntry name="Kill Rig" id="c5a4-7f18-bef3-10c5" hidden="false" import="true" type="upgrade"/>
     <selectionEntry name="Breaka Boyz" id="f973-7825-446f-c183" hidden="false" import="true" type="upgrade"/>
