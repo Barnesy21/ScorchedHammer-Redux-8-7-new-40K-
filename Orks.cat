@@ -222,6 +222,11 @@
         <categoryLink name="Fast Attack" id="44ac-c50f-d3ee-60b6" hidden="false" primary="true" targetId="a2f8-3f8a-6b0f-82d7"/>
       </categoryLinks>
     </entryLink>
+    <entryLink name="Big Nobz" id="b164-51e8-42c2-aaea" hidden="false" import="true" targetId="4108-4f04-a45b-e5c1" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Elite" id="7f84-81ca-16e1-740a" hidden="false" primary="true" targetId="f4bc-7f06-10ba-80a3"/>
+      </categoryLinks>
+    </entryLink>
   </entryLinks>
   <selectionEntries>
     <selectionEntry name="Ghazghkull Thraka" id="5088-c61d-f0fc-7e4c" hidden="false" import="true" type="upgrade">
@@ -2167,6 +2172,19 @@ When rolling to wound this unit, use the Big Mek’s Toughness while it is on th
         <characteristic name="Description" typeId="a1eb-0258-504f-a2f2">This unit is Eligible to fight in a turn in which they are in close combat.</characteristic>
       </characteristics>
     </profile>
+    <profile name="Big Nobz" id="894a-514f-ff2f-905a" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+      <characteristics>
+        <characteristic name="M" typeId="f861-1936-95cc-e6d3">6&quot;</characteristic>
+        <characteristic name="WS" typeId="6d32-22be-cfa3-e21b">3+</characteristic>
+        <characteristic name="BS" typeId="a1a2-1b7c-7431-d43d">5+</characteristic>
+        <characteristic name="S" typeId="ffee-9c9b-6655-d843">5</characteristic>
+        <characteristic name="T" typeId="7dd6-7000-6498-6a92">5</characteristic>
+        <characteristic name="W" typeId="f05f-2129-62a8-9a30">3</characteristic>
+        <characteristic name="A" typeId="d794-d261-842e-1ef8">3</characteristic>
+        <characteristic name="Ld" typeId="95fd-4f19-4acc-61f8">7</characteristic>
+        <characteristic name="Save" typeId="952f-14da-4484-d1ea">4+</characteristic>
+      </characteristics>
+    </profile>
   </sharedProfiles>
   <sharedRules>
     <rule name="Dakka Dakka Dakka" id="feb4-9b03-3a5c-0f74" hidden="false">
@@ -2465,7 +2483,7 @@ weapon by a model in a unit with this Subkultur, while that model or any model i
             </modifier>
           </modifiers>
           <selectionEntries>
-            <selectionEntry name="Weaponz" id="c1a2-193a-10ca-a44c" hidden="false" import="true" type="upgrade">
+            <selectionEntry name="Weaponz" id="c1a2-193a-10ca-a44c" defaultAmount="1" hidden="false" import="true" type="upgrade">
               <constraints>
                 <constraint id="f093-948a-08ec-bf08" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
@@ -2478,7 +2496,7 @@ weapon by a model in a unit with this Subkultur, while that model or any model i
                     <infoLink name="Shoota" id="38d0-0dfa-7960-53bb" hidden="false" targetId="9369-dfe9-b17f-1476" type="profile"/>
                   </infoLinks>
                 </selectionEntry>
-                <selectionEntry name="Choppa &amp; Slugga" id="8e46-7986-9e38-6e9a" hidden="false" import="true" type="upgrade">
+                <selectionEntry name="Choppa &amp; Slugga" id="8e46-7986-9e38-6e9a" defaultAmount="1" hidden="false" import="true" type="upgrade">
                   <constraints>
                     <constraint id="3603-a7c4-4d4c-1495" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
@@ -2508,7 +2526,7 @@ weapon by a model in a unit with this Subkultur, while that model or any model i
             <infoLink name="Stikkbomb" id="acb2-0e89-8ebf-e840" hidden="false" targetId="1bec-a1d4-a769-b786" type="profile"/>
           </infoLinks>
           <selectionEntries>
-            <selectionEntry name="Weaponz" id="d3b4-32ba-a505-9927" hidden="false" import="true" type="upgrade">
+            <selectionEntry name="Weaponz" id="d3b4-32ba-a505-9927" defaultAmount="1" hidden="false" import="true" type="upgrade">
               <constraints>
                 <constraint id="281d-a8b0-25c7-b05b" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="2"/>
                 <constraint id="2c62-2bd5-7df6-10b9" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
@@ -7104,6 +7122,13 @@ weapon by a model in a unit with this Subkultur, while that model or any model i
                 <infoLink name="Stikkbomb" id="684e-bd22-bfa8-189a" hidden="false" targetId="1bec-a1d4-a769-b786" type="profile"/>
                 <infoLink name="Deffgun" id="3246-51ce-7590-7b83" hidden="false" targetId="988d-e64c-bc40-aa9c" type="profile"/>
               </infoLinks>
+              <modifiers>
+                <modifier field="65bf-5519-e8a1-a802" type="set" value="4">
+                  <conditions>
+                    <condition childId="927c-e49e-5c6b-8a33" childName="Spanner" field="selections" scope="parent" shared="true" type="greaterThan" value="0"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </selectionEntry>
           </selectionEntries>
         </selectionEntry>
@@ -8441,5 +8466,544 @@ weapon by a model in a unit with this Subkultur, while that model or any model i
     <selectionEntry name="Hunter Rig" id="1c3c-2d1d-b075-6f54" hidden="false" import="true" type="upgrade"/>
     <selectionEntry name="Kill Rig" id="c5a4-7f18-bef3-10c5" hidden="false" import="true" type="upgrade"/>
     <selectionEntry name="Breaka Boyz" id="f973-7825-446f-c183" hidden="false" import="true" type="upgrade"/>
+    <selectionEntry name="Big Nobz" id="4108-4f04-a45b-e5c1" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Infantry" id="2b29-d666-9521-ab41" hidden="false" primary="false" targetId="2853-e9f2-7a9e-0e91"/>
+        <categoryLink name="Faction: Ork" id="c800-a334-5a77-9709" hidden="false" primary="false" targetId="363c-d816-cf96-15a3"/>
+        <categoryLink name="Nobz" id="675b-86df-9fee-df4e" hidden="false" primary="false" targetId="98ff-c62a-8313-a451"/>
+        <categoryLink name="Faction: &lt;Clan&gt;" id="073a-5333-e7b2-fac7" hidden="false" primary="false" targetId="820e-9090-439a-e7d1"/>
+      </categoryLinks>
+      <infoLinks>
+        <infoLink name="Riled Up" id="b37c-9718-11f9-ca6e" hidden="false" targetId="a095-edc1-6ea8-2e6d" type="rule"/>
+        <infoLink name="Dakka Dakka Dakka" id="5267-1c9b-b37e-f7af" hidden="false" targetId="feb4-9b03-3a5c-0f74" type="rule"/>
+        <infoLink name="Mob Rule" id="46aa-bde8-38d5-4d87" hidden="false" targetId="65d2-d249-0c9f-97d2" type="rule"/>
+        <infoLink name="Keepin&apos; Order" id="a2c7-773b-7e31-cd49" hidden="false" targetId="098f-ecf2-3c7a-c221" type="profile"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry name="Big Nobz" id="5878-f329-de9a-69d9" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="bf96-cc89-b710-0b5e" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="5"/>
+            <constraint id="14a4-2c32-fa1d-3554" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="9"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="18"/>
+            <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+            <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Big Nobz" id="5aec-5445-0920-73d2" hidden="false" targetId="894a-514f-ff2f-905a" type="profile"/>
+            <infoLink name="Stikkbomb" id="7ef7-075c-dada-4829" hidden="false" targetId="1bec-a1d4-a769-b786" type="profile"/>
+          </infoLinks>
+          <modifiers>
+            <modifier field="bf96-cc89-b710-0b5e" type="decrement" value="1">
+              <conditions>
+                <condition childId="e088-272e-cb7f-1e94" childName="Big Boss" field="selections" scope="parent" shared="true" type="greaterThan" value="0"/>
+              </conditions>
+            </modifier>
+            <modifier field="14a4-2c32-fa1d-3554" type="decrement" value="1">
+              <conditions>
+                <condition childId="75f3-aebb-0fed-4d7f" childName="BannerNob" field="selections" scope="parent" shared="true" type="greaterThan" value="0"/>
+              </conditions>
+            </modifier>
+            <modifier field="14a4-2c32-fa1d-3554" type="decrement" value="1">
+              <conditions>
+                <condition childId="e088-272e-cb7f-1e94" childName="Big Boss" field="selections" scope="parent" shared="true" type="greaterThan" value="0"/>
+              </conditions>
+            </modifier>
+            <modifier field="bf96-cc89-b710-0b5e" type="decrement" value="1">
+              <conditions>
+                <condition childId="75f3-aebb-0fed-4d7f" childName="BannerNob" field="selections" scope="parent" shared="true" type="greaterThan" value="0"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <selectionEntries>
+            <selectionEntry name="Weaponz" id="fecf-cd7c-c395-5c54" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="a1ef-b7d1-0cd3-c800" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="2"/>
+                <constraint id="6a05-f983-ac70-1d1d" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry name="Big Choppa" id="3e9d-1fe3-f86c-ae54" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="765b-1ece-c0e8-4eec" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="5"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Big Choppa" id="816a-9522-2953-8167" hidden="false" targetId="f1a2-3730-6c8d-e3e9" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Choppa" id="63fe-04dc-b656-78d6" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="d817-8363-6f82-56c3" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink name="Choppa" id="4783-11b4-c6c4-e467" hidden="false" targetId="9640-74f1-8976-4724" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Killsaw" id="4fed-5ccc-2a82-7e84" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="8bd7-d1fb-d2cf-1e72" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="15"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Killsaw" id="0254-90de-5359-32cb" hidden="false" targetId="7bc6-9c25-bc92-d95a" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Power Stabba" id="e02c-54fb-84bc-e5af" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="b407-50ad-cb99-5c29" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="3"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Power Stabba" id="02be-9255-e456-84a1" hidden="false" targetId="0b73-4f66-9ff8-b2a6" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Power Klaw" id="8dc5-1440-2ce3-6802" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="e23f-595d-31b3-3028" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="13"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Power Klaw" id="b19d-01cd-d6b9-9ce9" hidden="false" targetId="716b-5f84-aece-f6f4" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Kombi-Rokkit" id="4c48-54de-9359-30e5" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="73bd-9920-ec04-afcb" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="12"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Kombi-Shoota" id="b348-4e66-39b6-2ea3" hidden="false" targetId="cc35-b9cd-b753-2d77" type="profile"/>
+                    <infoLink name="Kombi-Rokkit" id="761c-93f7-4422-bd6b" hidden="false" targetId="8e0a-bb2b-3caa-b9a6" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Kombi-Shoota" id="bd9c-358d-c21d-fe73" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="68bc-c28a-4e5b-6b93" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="2"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Kombi-Shoota" id="501a-d147-4a37-66cc" hidden="false" targetId="cc35-b9cd-b753-2d77" type="profile"/>
+                    <infoLink name="Kombi-Shoota" id="100f-8de3-94ca-5460" hidden="false" targetId="cc35-b9cd-b753-2d77" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Kombi-Skorcha" id="ef88-0aba-07f0-9442" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="4794-7606-a762-b268" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="17"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Kombi-Skorcha" id="9e12-0b1b-3ee5-e756" hidden="false" targetId="2988-4f7d-a026-5fdb" type="profile"/>
+                    <infoLink name="Kombi-Shoota" id="de47-f387-ba0e-169a" hidden="false" targetId="cc35-b9cd-b753-2d77" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Slugga" id="6e0e-7a7b-98c7-9ac0" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="2d25-f5ca-bdd0-1c87" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink name="Slugga" id="5b5e-134b-f7b8-ae1a" hidden="false" targetId="4e49-8a76-a880-374c" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntry>
+            <selectionEntry name="Shoota" id="20de-1a6a-2ddd-4a36" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="193b-36de-a8ed-a6e0" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Shoota" id="e5a5-b2c6-6d6d-7e08" hidden="false" targetId="9369-dfe9-b17f-1476" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntry>
+        <selectionEntry name="Big Boss" id="e088-272e-cb7f-1e94" hidden="false" import="true" type="model">
+          <categoryLinks>
+            <categoryLink name="Nobz" id="94b0-ac6e-9da0-0b1c" hidden="false" primary="false" targetId="98ff-c62a-8313-a451"/>
+          </categoryLinks>
+          <constraints>
+            <constraint id="f8f2-3a80-d28b-64db" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="50"/>
+            <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+            <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Stikkbomb" id="edb7-c2a5-7101-19f9" hidden="false" targetId="1bec-a1d4-a769-b786" type="profile"/>
+            <infoLink name="Big Nobz" id="8568-5f08-c781-b2de" hidden="false" targetId="894a-514f-ff2f-905a" type="profile"/>
+          </infoLinks>
+          <profiles>
+            <profile name="Big Boss" id="a890-36fd-8348-7908" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+              <characteristics>
+                <characteristic name="M" typeId="f861-1936-95cc-e6d3">6&quot;</characteristic>
+                <characteristic name="WS" typeId="6d32-22be-cfa3-e21b">2+</characteristic>
+                <characteristic name="BS" typeId="a1a2-1b7c-7431-d43d">5+</characteristic>
+                <characteristic name="S" typeId="ffee-9c9b-6655-d843">5</characteristic>
+                <characteristic name="T" typeId="7dd6-7000-6498-6a92">5</characteristic>
+                <characteristic name="W" typeId="f05f-2129-62a8-9a30">4</characteristic>
+                <characteristic name="A" typeId="d794-d261-842e-1ef8">4</characteristic>
+                <characteristic name="Ld" typeId="95fd-4f19-4acc-61f8">7</characteristic>
+                <characteristic name="Save" typeId="952f-14da-4484-d1ea">4+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntries>
+            <selectionEntry name="Weaponz" id="68e6-2ffc-7da9-b517" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="90d3-7ade-4590-819a" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="2"/>
+                <constraint id="adf9-5e4c-0e23-9880" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry name="Big Choppa" id="76e0-ff26-1ba8-7760" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="278d-3e1a-e9b9-e331" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="5"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Big Choppa" id="6fd3-06cf-7979-34a2" hidden="false" targetId="f1a2-3730-6c8d-e3e9" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Choppa" id="c72f-c765-8165-64d5" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="4017-849b-b6f1-e8b6" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink name="Choppa" id="9e09-34e8-a2d6-2ad2" hidden="false" targetId="9640-74f1-8976-4724" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Killsaw" id="c40d-c8e2-7a5f-2d85" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="d540-86b1-dc7f-59f1" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="15"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Killsaw" id="5972-9aa1-1dfa-8bc0" hidden="false" targetId="7bc6-9c25-bc92-d95a" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Power Stabba" id="4f05-7cc5-8477-b885" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="2b26-0902-6e94-40af" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="3"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Power Stabba" id="7b24-719d-9f8e-712a" hidden="false" targetId="0b73-4f66-9ff8-b2a6" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Power Klaw" id="eed2-976b-05e7-3444" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="66be-d00e-3b08-be0c" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="13"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Power Klaw" id="a224-4740-f888-07b7" hidden="false" targetId="716b-5f84-aece-f6f4" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Kombi-Rokkit" id="12bc-515a-f9bf-94e4" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="5a57-5cbf-3908-5e09" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="12"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Kombi-Shoota" id="6524-fa0d-95e1-8ef4" hidden="false" targetId="cc35-b9cd-b753-2d77" type="profile"/>
+                    <infoLink name="Kombi-Rokkit" id="0bfe-3ffb-c578-87b5" hidden="false" targetId="8e0a-bb2b-3caa-b9a6" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Kombi-Shoota" id="ade8-847c-7bdf-3796" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="f1e3-8be2-dcae-a3c3" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="2"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Kombi-Shoota" id="f1c5-66d8-f19c-26f7" hidden="false" targetId="cc35-b9cd-b753-2d77" type="profile"/>
+                    <infoLink name="Kombi-Shoota" id="6850-3af7-0676-8991" hidden="false" targetId="cc35-b9cd-b753-2d77" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Kombi-Skorcha" id="f896-3f1b-ac77-76e8" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="367c-579c-9f05-af2e" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="17"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Kombi-Skorcha" id="8dc0-4647-216a-d3dc" hidden="false" targetId="2988-4f7d-a026-5fdb" type="profile"/>
+                    <infoLink name="Kombi-Shoota" id="0ea8-db7d-6a29-5271" hidden="false" targetId="cc35-b9cd-b753-2d77" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Slugga" id="4ea3-093a-bb40-ebe4" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="4176-4381-88f8-db33" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink name="Slugga" id="a4af-29da-13c6-e7f1" hidden="false" targetId="4e49-8a76-a880-374c" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntry>
+            <selectionEntry name="Shoota" id="2f1d-9ccd-f50b-ec81" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="3b40-be20-75e1-b3a4" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Shoota" id="3647-6bc6-345e-f1a5" hidden="false" targetId="9369-dfe9-b17f-1476" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntry>
+        <selectionEntry name="Ammo Runt" id="194b-8b81-2bc6-6344" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="fdc4-36d1-9bad-f6d7" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="4"/>
+            <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+            <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Ammo Runt" id="9e79-75df-bc75-a3ed" hidden="false" targetId="2bf6-c819-27ea-ecf2" type="profile"/>
+            <infoLink name="Ammo Runt" id="0117-e91b-7190-fc98" hidden="false" targetId="67a0-f55d-cd37-b199" type="profile"/>
+          </infoLinks>
+          <modifiers>
+            <modifier field="fdc4-36d1-9bad-f6d7" type="set" value="2">
+              <conditions>
+                <condition childId="5878-f329-de9a-69d9" field="selections" scope="parent" shared="true" type="greaterThan" value="8"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </selectionEntry>
+        <selectionEntry name="BannerNob" id="75f3-aebb-0fed-4d7f" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="9722-f055-c6f7-efc3" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="25"/>
+            <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+            <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Big Nobz" id="cb09-31b0-594e-05f5" hidden="false" targetId="894a-514f-ff2f-905a" type="profile"/>
+            <infoLink name="Stikkbomb" id="87f3-10a9-f72a-55d7" hidden="false" targetId="1bec-a1d4-a769-b786" type="profile"/>
+          </infoLinks>
+          <profiles>
+            <profile name="Waaagh Banner" id="dfa9-fa39-8d48-6372" hidden="false" typeId="10e3-235b-fd89-87a6" typeName="Abillities">
+              <characteristics>
+                <characteristic name="Description" typeId="a1eb-0258-504f-a2f2">Once Per game, every Ork boyz and Nobz unit within 9&quot; of this unit are riled up for the remainder of the turn.
+
+
+In additon friendly Ork units within 6&quot; of this unit may re-roll charge roles</characteristic>
+              </characteristics>
+            </profile>
+            <profile name="BannerNob" id="7e17-0e89-8600-bef3" hidden="false" typeId="800f-21d0-4387-c943" typeName="Unit">
+              <characteristics>
+                <characteristic name="M" typeId="f861-1936-95cc-e6d3">6&quot;</characteristic>
+                <characteristic name="WS" typeId="6d32-22be-cfa3-e21b">3+</characteristic>
+                <characteristic name="BS" typeId="a1a2-1b7c-7431-d43d">5+</characteristic>
+                <characteristic name="S" typeId="ffee-9c9b-6655-d843">5</characteristic>
+                <characteristic name="T" typeId="7dd6-7000-6498-6a92">5</characteristic>
+                <characteristic name="W" typeId="f05f-2129-62a8-9a30">4</characteristic>
+                <characteristic name="A" typeId="d794-d261-842e-1ef8">4</characteristic>
+                <characteristic name="Ld" typeId="95fd-4f19-4acc-61f8">8</characteristic>
+                <characteristic name="Save" typeId="952f-14da-4484-d1ea">4+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntries>
+            <selectionEntry name="Weaponz" id="6e4c-ed38-4a90-c718" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="371b-4730-c69b-cd1e" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="2"/>
+                <constraint id="9676-e2ac-6c22-8132" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry name="Big Choppa" id="127c-bbac-4ed2-2104" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="f5cf-bdbc-6f8a-2d94" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="5"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Big Choppa" id="fef0-42e2-04e4-0481" hidden="false" targetId="f1a2-3730-6c8d-e3e9" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Choppa" id="fe03-4b73-e812-6a34" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="2a26-242b-6bbe-fde1" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink name="Choppa" id="c59d-0d3a-6080-ca43" hidden="false" targetId="9640-74f1-8976-4724" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Killsaw" id="c1aa-7a1b-7329-474d" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="d221-67d9-a5fb-895f" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="15"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Killsaw" id="d60b-8365-0cc1-e682" hidden="false" targetId="7bc6-9c25-bc92-d95a" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Power Stabba" id="ad9d-1b37-c1f6-988a" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="4506-84bd-f127-1545" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="3"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Power Stabba" id="a822-ef72-dae1-f22e" hidden="false" targetId="0b73-4f66-9ff8-b2a6" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Power Klaw" id="194d-76b8-fc1c-24db" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="f1b7-6ef6-0924-625f" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="13"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Power Klaw" id="a372-6629-9fba-dbed" hidden="false" targetId="716b-5f84-aece-f6f4" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Kombi-Rokkit" id="1ac0-e004-4435-debb" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="81dc-db3d-ddad-c33a" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="12"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Kombi-Shoota" id="2466-c936-8b5d-6e64" hidden="false" targetId="cc35-b9cd-b753-2d77" type="profile"/>
+                    <infoLink name="Kombi-Rokkit" id="19ec-a28c-47e1-035c" hidden="false" targetId="8e0a-bb2b-3caa-b9a6" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Kombi-Shoota" id="3a2c-1e35-207a-99d0" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="b745-4513-62a8-9f1e" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="2"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Kombi-Shoota" id="2200-1d4f-157c-0c10" hidden="false" targetId="cc35-b9cd-b753-2d77" type="profile"/>
+                    <infoLink name="Kombi-Shoota" id="5c38-a15e-2f61-d5d1" hidden="false" targetId="cc35-b9cd-b753-2d77" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Kombi-Skorcha" id="c5b2-676b-aa35-efd7" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="6e7d-8808-4aee-c321" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="cc70-4a02-fa6e-e0b2" value="17"/>
+                    <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                    <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Kombi-Skorcha" id="40f0-50e5-534b-5c95" hidden="false" targetId="2988-4f7d-a026-5fdb" type="profile"/>
+                    <infoLink name="Kombi-Shoota" id="3ffc-185f-df39-640a" hidden="false" targetId="cc35-b9cd-b753-2d77" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Slugga" id="44a8-6bf5-4163-9b51" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="a84b-4d7a-9244-e5ec" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink name="Slugga" id="c5b3-2b12-1e1e-a258" hidden="false" targetId="4e49-8a76-a880-374c" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntry>
+            <selectionEntry name="Shoota" id="6172-b26e-7d06-b5c8" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="9ec1-b258-627c-e60d" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="PL" typeId="edc4-6fbc-a1d5-3d58" value="0"/>
+                <cost name="CP" typeId="3e73-ebb4-4a79-ba46" value="0"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Shoota" id="58f1-11e2-0e23-217c" hidden="false" targetId="9369-dfe9-b17f-1476" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
   </sharedSelectionEntries>
 </catalogue>
